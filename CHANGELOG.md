@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.6](https://github.com/cloetzi/garmin-connect-personal-api-mcp/compare/v0.1.5...v0.1.6) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ruby to v4.1.0 ([#50](https://github.com/cloetzi/garmin-connect-personal-api-mcp/issues/50)) ([30f4f9e](https://github.com/cloetzi/garmin-connect-personal-api-mcp/commit/30f4f9ea5468fc0a7be80825b3ac469d9008589f))
+
 ## [0.1.5](https://github.com/cloetzi/garmin-connect-personal-api-mcp/compare/v0.1.4...v0.1.5) (2026-12-07)
 
 
